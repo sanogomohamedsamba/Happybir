@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Félicitations</string>
+    <string name="congratulations_message">Happy Birthday!</string>
+    <string name="sender_name">From , Emma</string>
+</resources>
